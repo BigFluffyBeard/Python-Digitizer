@@ -748,7 +748,7 @@ def exporteru(state: FPDState):
     if do_resample:
         Xpr, Ypr = duct_tape(Xp, Yp, parent = root)
 
-        print(f"suck my ballz!!! {Xpr}")
+        print(f"Let's see waht the damage is. {Xpr}")
         print(f"after duct tape - Xpr: {Xpr}, Ypr: {Ypr}")
 
         if Xpr is None or Ypr is None:
@@ -830,3 +830,4 @@ def exporteru(state: FPDState):
 
 # if __name__ == "__main__":
     # freeplotdigitizercopy()
+
